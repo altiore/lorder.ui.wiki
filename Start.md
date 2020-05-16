@@ -36,49 +36,6 @@
 
 Мы понимаем - Git не всегда прост для всех. Если тебе кажется сложным сделать Pull Request с чистой Git историей, все в порядке - мы всегда можем [squash and merge](https://help.github.com/articles/about-pull-request-merges/#squash-and-merge-your-pull-request-commits) это.
 
+##### [Полезные команды Git](https://github.com/altiore/altiore.ui/wiki/Git)
+
 #### Ничего не бойся - я с тобой!
-
-### Полезные команды git
-
-#### 1. Колнировать репозиторий
-```bash
-git clone git@github.com:altiore/altiore.ui.git
-```
-
-#### 2. Добавить изменения в индексацию git и зафиксировать (создать commit)
-```bash
-git add .
-git commit -m 'AL-XXX: краткое описание изменений'
-```
-
-#### 3. Запушить ветку в удаленный git репозиторий
-```bash
-git push
-``` 
-
-#### 4. Синхронизировать локальную ветку с master
-```bash
-git pull --rebase origin master
-```
-
-#### 5. Переписать историю коммитов, например, чтоб удалить лишние коммиты
-```bash
-git fetch origin
-git rebase origin/master --interactive
-```
-может понадобится исправить конфликты вручную и выполнить (СЛЕДУЙ ПОДСКАЗКАМ git!!!):
-```bash
-git add .
-git rebase --continue
-```
-
-#### 6. Добавить исправления в ТОТ ЖЕ коммит (commit)
-```bash
-git add .
-git commit --amend
-```
-
-#### 7. Запушить ветку с исправленной историей commit-ов
-```bash
-git push -f
-```
